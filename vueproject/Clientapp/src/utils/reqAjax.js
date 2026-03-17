@@ -6,7 +6,7 @@
 */
 import axios from 'axios';
 import qs from 'qs';
-var baseUrl = 'http://10.3.136.7:88/';
+var baseUrl = 'http://localhost:88/';
 var fliterUrl = function(url){
     if(url.startsWith('http')){
         return url;

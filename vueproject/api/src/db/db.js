@@ -2,7 +2,7 @@ var mysql = require('mysql');
 
 var db = mysql.createPool({
     connectionLimit: 10,
-    host: "10.3.136.7",
+    host: "localhost",
     user: 'root',
     password: '',
     database: 'spw',
